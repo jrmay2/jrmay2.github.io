@@ -28,3 +28,11 @@ footer p{
 body{
     margin: 0;
 }
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+    color: darkgoldenrod;
+}
